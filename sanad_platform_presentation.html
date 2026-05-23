@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sanad Platform – Interactive Presentation</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div id="pres">
+  <div class="nav-bar">
+    <div class="nav-dots" id="dots"></div>
+    <span class="slide-num" id="slideNum">1 / 9</span>
+    <span class="nav-hint">Click to advance →</span>
+  </div>
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+
+  <!--  SLIDE 1 – COVER  -->
+  <div class="slide active" id="s1" data-total="5">
+    <div class="s1-deco c1"></div>
+    <div class="s1-deco c2"></div>
+    <div class="s1-deco c3"></div>
+
+    <!-- Floating particles -->
+    <div class="particle" style="width:6px;height:6px;background:var(--gold);left:60%;top:70%;animation-delay:0s;animation-duration:6s;"></div>
+    <div class="particle" style="width:4px;height:4px;background:var(--blue);left:75%;top:50%;animation-delay:1.5s;animation-duration:8s;"></div>
+    <div class="particle" style="width:8px;height:8px;background:var(--gold);left:80%;top:65%;animation-delay:3s;animation-duration:7s;"></div>
+
+    <!-- Inline SVG illustration: graduation cap + stars -->
+    <svg class="slide-illustration" width="200" height="180" viewBox="0 0 200 180" fill="none" xmlns="http://www.w3.org/2000/svg" style="opacity:.15;animation:float 7s ease-in-out infinite;">
+      <ellipse cx="100" cy="90" rx="80" ry="60" stroke="#f5a623" stroke-width="2"/>
+      <polygon points="100,30 130,65 100,55 70,65" fill="#f5a623" opacity=".8"/>
+      <rect x="88" y="55" width="24" height="30" rx="4" fill="#f5a623" opacity=".5"/>
+      <circle cx="60" cy="40" r="5" fill="#4a90d9" opacity=".7"/>
+      <circle cx="145" cy="55" r="4" fill="#4a90d9" opacity=".5"/>
+      <circle cx="50" cy="110" r="3" fill="#f5a623" opacity=".6"/>
+      <path d="M40 80 Q100 160 160 80" stroke="#4a90d9" stroke-width="1.5" fill="none" stroke-dasharray="6,4"/>
+    </svg>
+
+    <div class="rv" data-step="1">
+      <div class="s1-badge">Next-Generation Digital Education</div>
+    </div>
+    <div class="rv" data-step="2">
+      <div class="s1-title">SANAD <span>Platform</span></div>
+    </div>
+    <div class="rv" data-step="3">
+      <div class="s1-sub">Support for Students · Tools for Teachers · Dashboard for Administration</div>
+    </div>
+    <div class="rv" data-step="4">
+      <div class="s1-tagline">Transforming education into a rewarding, interactive experience that elevates academic performance</div>
+    </div>
+    <div class="rv" data-step="5">
+      <div class="s1-btn">Start the Interactive Tour</div>
+    </div>
+  </div>
+
+  <!--  SLIDE 2 – PROBLEM  -->
+  <div class="slide" id="s2" data-total="5">
+    <!-- SVG illustration: broken vs connected nodes -->
+    <svg style="position:absolute;right:20px;top:50%;transform:translateY(-50%);opacity:.05;pointer-events:none;" width="140" height="200" viewBox="0 0 140 200">
+      <circle cx="70" cy="30" r="20" stroke="#ef4444" stroke-width="3" fill="none"/>
+      <circle cx="30" cy="100" r="16" stroke="#ef4444" stroke-width="2" fill="none"/>
+      <circle cx="110" cy="100" r="16" stroke="#ef4444" stroke-width="2" fill="none"/>
+      <line x1="70" y1="50" x2="30" y2="84" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,3"/>
+      <line x1="70" y1="50" x2="110" y2="84" stroke="#ef4444" stroke-width="2" stroke-dasharray="5,3"/>
+    </svg>
+
+    <div class="rv" data-step="1">
+      <div class="s2-header">The Problem We Solve</div>
+      <div class="s2-sub">Traditional education drains student motivation — Sanad restores it</div>
+    </div>
+    <div class="s2-cols">
+      <div class="rv" data-step="2">
+        <div class="s2-card bad">
+          <div class="s2-card-title">⚠ Before Sanad</div>
+          <div class="s2-item"><div class="ic">✕</div><span>Students passively receive information with no real interaction</span></div>
+          <div class="s2-item"><div class="ic">✕</div><span>No genuine incentive motivating students to participate</span></div>
+          <div class="s2-item"><div class="ic">✕</div><span>Teachers can't gauge student progress until exam time</span></div>
+          <div class="s2-item"><div class="ic">✕</div><span>Administration lacks reliable data for informed decisions</span></div>
+        </div>
+      </div>
+      <div class="s2-arrow rv" data-step="3">→</div>
+      <div class="rv" data-step="4">
+        <div class="s2-card good">
+          <div class="s2-card-title">✓ With Sanad</div>
+          <div class="s2-item"><div class="ic">✓</div><span>Students actively engage: tap, solve, earn points in real-time</span></div>
+          <div class="s2-item"><div class="ic">✓</div><span>Smart rewards system makes learning fun and purposeful</span></div>
+          <div class="s2-item"><div class="ic">✓</div><span>Teachers see every student's progress moment by moment</span></div>
+          <div class="s2-item"><div class="ic">✓</div><span>Administration gets instant detailed reports for every class</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" data-step="5" style="margin-top:16px;text-align:center;font-size:12px;color:var(--muted);font-style:italic;">
+      The difference isn't just technology — it's a complete shift in how learning happens
+    </div>
+  </div>
+
+  <!-- SLIDE 3 – USERS -->
+  <div class="slide" id="s3" data-total="5">
+    <div class="rv" data-step="1">
+      <div class="s3-header">Who Uses the Platform?</div>
+      <div class="s3-sub">Three integrated roles — each seeing exactly what they need</div>
+    </div>
+    <div class="s3-grid">
+      <div class="rv" data-step="3">
+        <div class="s3-card">
+          <div class="s3-card-head blue">
+            <div class="s3-icon">🎓</div>
+            <div class="s3-role">Student</div>
+          </div>
+          <div class="s3-body">
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Access a personal study environment with lessons and tasks</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Participate in interactive activities and earn instant points</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Redeem points for academic or motivational rewards</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Track personal progress against monthly goals</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" data-step="4">
+        <div class="s3-card">
+          <div class="s3-card-head gold">
+            <div class="s3-icon">👩‍🏫</div>
+            <div class="s3-role">Teacher</div>
+          </div>
+          <div class="s3-body">
+            <div class="s3-feat"><div class="s3-dot" style="background:#f5a623"></div><span>Design interactive lessons with built-in easy-to-use tools</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#f5a623"></div><span>Monitor each student's strengths and weaknesses individually</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#f5a623"></div><span>Send custom extra activities to students who need support</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#f5a623"></div><span>Receive instant alerts when a student's performance drops</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" data-step="5">
+        <div class="s3-card">
+          <div class="s3-card-head navy">
+            <div class="s3-icon">👨‍💼</div>
+            <div class="s3-role">Administration</div>
+          </div>
+          <div class="s3-body">
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Central control panel showing data for all classes and teachers</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Set reward criteria: 500 points earns a badge or certificate</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Export monthly performance reports with a single click</span></div>
+            <div class="s3-feat"><div class="s3-dot" style="background:#4a90d9"></div><span>Compare engagement rates across classes and semesters</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" data-step="2" style="text-align:center;margin-bottom:10px;">
+      <span style="background:#eef2ff;color:var(--navy);font-size:12px;padding:5px 16px;border-radius:16px;font-weight:600;">One platform — three distinct perspectives</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 4 – FEATURES -->
+  <div class="slide" id="s4" data-total="5">
+    <!-- floating gear SVG -->
+    <svg style="position:absolute;right:30px;bottom:30px;opacity:.05;animation:spin 20s linear infinite;pointer-events:none;" width="160" height="160" viewBox="0 0 160 160">
+      <circle cx="80" cy="80" r="50" stroke="#f5a623" stroke-width="4" fill="none"/>
+      <circle cx="80" cy="80" r="25" stroke="#4a90d9" stroke-width="3" fill="none"/>
+      <line x1="80" y1="20" x2="80" y2="35" stroke="#f5a623" stroke-width="4"/>
+      <line x1="80" y1="125" x2="80" y2="140" stroke="#f5a623" stroke-width="4"/>
+      <line x1="20" y1="80" x2="35" y2="80" stroke="#f5a623" stroke-width="4"/>
+      <line x1="125" y1="80" x2="140" y2="80" stroke="#f5a623" stroke-width="4"/>
+      <line x1="36" y1="36" x2="47" y2="47" stroke="#f5a623" stroke-width="3"/>
+      <line x1="113" y1="113" x2="124" y2="124" stroke="#f5a623" stroke-width="3"/>
+      <line x1="124" y1="36" x2="113" y2="47" stroke="#f5a623" stroke-width="3"/>
+      <line x1="47" y1="113" x2="36" y2="124" stroke="#f5a623" stroke-width="3"/>
+    </svg>
+
+    <div class="rv" data-step="1">
+      <div class="s4-header">What Makes Sanad Different?</div>
+      <div class="s4-sub">Not just a video platform — a fully integrated learning ecosystem</div>
+    </div>
+    <div class="s4-grid">
+      <div class="rv" data-step="2">
+        <div class="s4-card">
+          <img class="s4-card-img" src="./photo_5222139259790237681_y.jpg" alt="Interactive Lessons" onerror="this.style.display='none'"/>
+          <div class="s4-card-body">
+          <div class="s4-icon-wrap" style="background:rgba(74,144,217,.2);">🎮</div>
+          <div>
+            <div class="s4-card-title">Truly Interactive Lessons</div>
+            <div class="s4-card-desc">Students don't just watch — they answer, complete, and solve inside the lesson itself, earning instant feedback with every step</div>
+          </div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" data-step="3">
+        <div class="s4-card">
+          <img class="s4-card-img" src="./photo_5222139259790237683_y.jpg" alt="Points & Levels" onerror="this.src='https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&q=80'"/>
+          <div class="s4-card-body">
+          <div class="s4-icon-wrap" style="background:rgba(245,166,35,.2);">🏆</div>
+          <div>
+            <div class="s4-card-title">Points & Level System</div>
+            <div class="s4-card-desc">Every activity earns instant points. Every achievement unlocks a new level. Progress is visible, motivating, and shareable</div>
+          </div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" data-step="4">
+        <div class="s4-card">
+          <img class="s4-card-img" src="./photo_5222139259790237685_y.jpg" alt="Adaptive Content" onerror="this.src='https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&q=80'"/>
+          <div class="s4-card-body">
+          <div class="s4-icon-wrap" style="background:rgba(16,185,129,.2);">📈</div>
+          <div>
+            <div class="s4-card-title">Adaptive Content</div>
+            <div class="s4-card-desc">Points unlock deeper, more advanced content — students evolve automatically at a pace that works for them</div>
+          </div>
+          </div>
+        </div>
+      </div>
+      <div class="rv" data-step="5">
+        <div class="s4-card">
+          <img class="s4-card-img" src="./photo_5222139259790237686_y.jpg" alt="School Rewards" onerror="this.src='https://images.unsplash.com/photo-1599658880436-c61792e70672?w=600&q=80'"/>
+          <div class="s4-card-body">
+          <div class="s4-icon-wrap" style="background:rgba(232,120,61,.2);">🎁</div>
+          <div>
+            <div class="s4-card-title">School-Defined Rewards</div>
+            <div class="s4-card-desc">Administration sets the rewards: certificates, badges, exemptions — any incentive that fits their educational environment</div>
+          </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" data-step="1" style="margin-top:12px;text-align:center;">
+      <span style="background:rgba(245,166,35,.12);color:var(--gold);font-size:11px;padding:5px 16px;border-radius:16px;border:1px solid rgba(245,166,35,.25);">Every feature is grounded in modern educational psychology</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 5 – HOW IT WORKS -->
+  <div class="slide" id="s5" data-total="7">
+    <!-- SVG: arrow flow -->
+    <svg style="position:absolute;right:20px;top:50%;transform:translateY(-50%);opacity:.06;pointer-events:none;" width="80" height="300" viewBox="0 0 80 300">
+      <path d="M40 10 L40 280 M30 265 L40 280 L50 265" stroke="#1b2e6b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="40" cy="60" r="6" fill="#4a90d9"/>
+      <circle cx="40" cy="120" r="6" fill="#2d5fa6"/>
+      <circle cx="40" cy="180" r="6" fill="#1b2e6b"/>
+      <circle cx="40" cy="240" r="6" fill="#f5a623"/>
+    </svg>
+
+    <div class="rv" data-step="1">
+      <div class="s5-header">How Does the Platform Work?</div>
+      <div class="s5-sub">The student's journey from first login to achievement</div>
+    </div>
+    <div class="s5-steps">
+      <div class="rv" data-step="2">
+        <div class="s5-step"><div class="s5-num" style="background:#4a90d9">1</div><div><div class="s5-step-title">Register & Log In</div><div class="s5-step-desc">Students and teachers sign in with personal accounts — each enters their own tailored environment</div></div></div>
+      </div>
+      <div class="rv" data-step="3">
+        <div class="s5-step"><div class="s5-num" style="background:#2d5fa6">2</div><div><div class="s5-step-title">Attend an Interactive Lesson</div><div class="s5-step-desc">The lesson contains built-in questions and tasks — every correct answer instantly adds points to the student's account</div></div></div>
+      </div>
+      <div class="rv" data-step="4">
+        <div class="s5-step"><div class="s5-num" style="background:#1b2e6b">3</div><div><div class="s5-step-title">Complete Activities & Homework</div><div class="s5-step-desc">Post-lesson activities award double points, and the teacher can see who finishes and who falls behind</div></div></div>
+      </div>
+      <div class="rv" data-step="5">
+        <div class="s5-step"><div class="s5-num" style="background:#f5a623">4</div><div><div class="s5-step-title">Spend Points & Level Up</div><div class="s5-step-desc">Students redeem points for rewards or advance their academic level, which is displayed on their profile</div></div></div>
+      </div>
+      <div class="rv" data-step="6">
+        <div class="s5-step"><div class="s5-num" style="background:#e8783d">5</div><div><div class="s5-step-title">Administration Reviews the Data</div><div class="s5-step-desc">Auto-generated weekly reports give administrators real numbers to drive meaningful decisions</div></div></div>
+      </div>
+      <div class="rv" data-step="7" style="text-align:center;padding:10px 0;">
+        <span style="background:#eef2ff;color:var(--navy);font-size:12px;padding:6px 18px;border-radius:16px;font-weight:600;">The cycle repeats — and students improve with every round</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 6 – DASHBOARD -->
+  <div class="slide" id="s6" data-total="5">
+    <!-- SVG: bar chart illustration -->
+    <svg style="position:absolute;right:24px;top:50%;transform:translateY(-50%);opacity:.06;pointer-events:none;" width="100" height="160" viewBox="0 0 100 160">
+      <rect x="10" y="90" width="18" height="60" rx="4" fill="#4a90d9"/>
+      <rect x="38" y="50" width="18" height="100" rx="4" fill="#f5a623"/>
+      <rect x="66" y="20" width="18" height="130" rx="4" fill="#10b981"/>
+      <line x1="5" y1="155" x2="95" y2="155" stroke="#1b2e6b" stroke-width="2"/>
+    </svg>
+
+    <div class="rv" data-step="1">
+      <div class="s6-header">Administration Dashboard</div>
+      <div class="s6-sub">Everything you need to run your school — in one place</div>
+    </div>
+    <div class="rv" data-step="2">
+      <div class="s6-stats">
+        <div class="s6-stat">
+          <div class="s6-stat-val" style="color:#4a90d9" data-target="87" data-suffix="%">0%</div>
+          <div class="s6-stat-lbl">Active Students This Week</div>
+        </div>
+        <div class="s6-stat">
+          <div class="s6-stat-val" style="color:#f5a623" data-target="320" data-suffix="">0</div>
+          <div class="s6-stat-lbl">Avg Weekly Points Earned</div>
+        </div>
+        <div class="s6-stat">
+          <div class="s6-stat-val" style="color:#10b981" data-target="1240" data-suffix="">0</div>
+          <div class="s6-stat-lbl">Activities Completed This Month</div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" data-step="3">
+      <div class="s6-list-title">📊 What Administration Sees on Their Dashboard</div>
+    </div>
+    <div class="s6-list">
+      <div class="rv" data-step="4">
+        <div class="s6-list-item"><div class="s6-list-ic" style="background:#4a90d9"></div>Most active students this week</div>
+      </div>
+      <div class="rv" data-step="4">
+        <div class="s6-list-item"><div class="s6-list-ic" style="background:#f5a623"></div>Teachers with highest student engagement</div>
+      </div>
+      <div class="rv" data-step="5">
+        <div class="s6-list-item"><div class="s6-list-ic" style="background:#10b981"></div>Cross-class performance comparison</div>
+      </div>
+      <div class="rv" data-step="5">
+        <div class="s6-list-item"><div class="s6-list-ic" style="background:#e8783d"></div>Define and adjust reward criteria</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 7 – STUDENT JOURNEY -->
+  <div class="slide" id="s7" data-total="6">
+    <div class="rv" data-step="1">
+      <div class="s7-header">A Real Student Journey</div>
+      <div class="s7-sub">From struggling to advanced — in just two weeks</div>
+    </div>
+    <div class="s7-journey">
+      <div class="rv" data-step="2">
+        <div class="s7-step" style="background:#fff5f5;border:1.5px solid #fcc;">
+          <span class="s7-emoji">😔</span>
+          <div class="s7-step-label" style="color:#c0392b">Day One</div>
+          <div class="s7-step-desc" style="color:#7f1d1d">Low level — 0 points — zero participation</div>
+        </div>
+      </div>
+      <div class="rv" data-step="3">
+        <div class="s7-step" style="background:#eff6ff;border:1.5px solid #bfdbfe;">
+          <span class="s7-emoji">📚</span>
+          <div class="s7-step-label" style="color:#1e40af">Week One</div>
+          <div class="s7-step-desc" style="color:#1e40af">Joins lessons — earns 80 pts — starts feeling progress</div>
+        </div>
+      </div>
+      <div class="rv" data-step="4">
+        <div class="s7-step" style="background:#eef2ff;border:1.5px solid #c3cef8;">
+          <span class="s7-emoji">🎯</span>
+          <div class="s7-step-label" style="color:#1b2e6b">Week Two</div>
+          <div class="s7-step-desc" style="color:#1b2e6b">Completes activities — reaches 250 pts — "Intermediate" level</div>
+        </div>
+      </div>
+      <div class="rv" data-step="5">
+        <div class="s7-step" style="background:#fffbeb;border:1.5px solid #fcd34d;">
+          <span class="s7-emoji">🌟</span>
+          <div class="s7-step-label" style="color:#92400e">Result</div>
+          <div class="s7-step-desc" style="color:#78350f">Advanced level + "Learning Ambassador" badge 🏆</div>
+        </div>
+      </div>
+    </div>
+    <div class="rv" data-step="6">
+      <div class="s7-prog-wrap">
+        <div class="s7-prog-label">Student level progress over two weeks</div>
+        <div class="s7-bar-bg"><div class="s7-bar-fill" id="journeyBar" style="background:linear-gradient(to right,#4a90d9,#f5a623)"></div></div>
+        <div class="s7-bar-pct">Went from 12% → 83% — real, measurable change</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE 8 – ROLES TABLE -->
+  <div class="slide" id="s8" data-total="4">
+    <div class="rv" data-step="1">
+      <div class="s8-header">Roles & Permissions Comparison</div>
+      <div class="s8-sub">Each user sees exactly what they need — nothing more, nothing less</div>
+    </div>
+    <div class="rv" data-step="2">
+      <table class="s8-table">
+        <tr>
+          <th>Capability</th>
+          <th>Student 🎓</th>
+          <th>Teacher 👩‍🏫</th>
+          <th>Admin 👨‍💼</th>
+        </tr>
+        <tr>
+          <td>Attend interactive lessons</td>
+          <td style="color:#4a90d9">✓ Full access</td>
+          <td style="color:rgba(255,255,255,.4)">— View only</td>
+          <td style="color:rgba(255,255,255,.4)">— View only</td>
+        </tr>
+        <tr>
+          <td>Points balance & rewards</td>
+          <td style="color:#4a90d9">✓ Personal</td>
+          <td style="color:rgba(255,255,255,.4)">— View only</td>
+          <td style="color:#f5a623">✓ Can edit</td>
+        </tr>
+      </table>
+    </div>
+    <div class="rv" data-step="3">
+      <table class="s8-table" style="margin-top:8px">
+        <tr>
+          <td>Design activities & lessons</td>
+          <td style="color:rgba(255,255,255,.4)">—</td>
+          <td style="color:#f5a623">✓ Full access</td>
+          <td style="color:rgba(255,255,255,.4)">— Review</td>
+        </tr>
+        <tr>
+          <td>Detailed performance reports</td>
+          <td style="color:rgba(255,255,255,.4)">— Limited</td>
+          <td style="color:#f5a623">✓ Own class</td>
+          <td style="color:#f5a623">✓ Full access</td>
+        </tr>
+      </table>
+    </div>
+    <div class="rv" data-step="4" style="margin-top:16px;text-align:center;">
+      <span style="background:rgba(245,166,35,.12);color:var(--gold);font-size:12px;padding:7px 18px;border-radius:16px;border:1px solid rgba(245,166,35,.25);">Permissions are fully customizable per school policy</span>
+    </div>
+  </div>
+
+  <!-- SLIDE 9 – CLOSING -->
+  <div class="slide" id="s9" data-total="4">
+    <!-- floating particles -->
+    <div class="particle" style="width:8px;height:8px;background:var(--gold);left:20%;top:80%;animation-delay:0s;"></div>
+    <div class="particle" style="width:5px;height:5px;background:var(--blue);left:50%;top:75%;animation-delay:1s;"></div>
+    <div class="particle" style="width:6px;height:6px;background:var(--gold);left:80%;top:85%;animation-delay:2s;"></div>
+    <div class="particle" style="width:4px;height:4px;background:#fff;left:35%;top:70%;animation-delay:1.5s;"></div>
+
+    <!-- SVG: diploma/star illustration -->
+    <svg style="position:absolute;right:50px;bottom:50px;opacity:.08;animation:float 8s ease-in-out infinite;pointer-events:none;" width="160" height="160" viewBox="0 0 160 160">
+      <polygon points="80,10 95,55 145,55 106,82 121,127 80,100 39,127 54,82 15,55 65,55" fill="#f5a623"/>
+    </svg>
+
+    <div class="s9-stars rv" data-step="1">
+      <span class="star-ani">★</span>
+      <span class="star-ani">★</span>
+      <span class="star-ani">★</span>
+      <span class="star-ani">★</span>
+      <span class="star-ani">★</span>
+    </div>
+    <div class="s9-quote rv" data-step="2">The future of education is <span>interactive</span>...</div>
+    <div class="s9-tagline rv" data-step="3">
+      Sanad is more than a platform — it's a genuine academic partner that supports students, empowers teachers, and equips administrators with the data they need to lead.
+    </div>
+    <div class="s9-contact rv" data-step="4">
+      <div class="s9-contact-item"><span>Email:</span> info@sanad-platform.com</div>
+      <div class="s9-contact-item"><span>Website:</span> www.sanad-platform.com</div>
+      <div class="s9-contact-item" style="font-size:11px;color:rgba(255,255,255,.35);">Sanad — Because every student deserves real support</div>
+    </div>
+  </div>
+</div><!-- /pres -->
+
+<script src="./script.js"></script>
+</body>
+</html>
